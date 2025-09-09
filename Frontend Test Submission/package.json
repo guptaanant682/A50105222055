@@ -10,7 +10,7 @@
     "eject": "react-scripts eject"
   },
   "keywords": ["react", "typescript", "material-ui", "url-shortener"],
-  "author": "ankit kumar verma",
+  "author": "Anant Gupta",
   "license": "ISC",
   "dependencies": {
     "@emotion/react": "^11.14.0",
